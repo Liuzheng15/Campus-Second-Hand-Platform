@@ -1,4 +1,4 @@
-<!-- 完善了商品列表展示 --><!-- 完善了商品列表展示 -->
+<!-- 完善了商品列表展示 -->
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <html>
